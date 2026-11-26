@@ -24,21 +24,43 @@
       }
   
       ul {
-        list-style: none;
-        padding: 0;
+        list-style: disc;
+        padding-left: 25px;
+        margin: 0 0 15px 0;
       }
-  
+
       li {
-        margin-bottom: 10px;
-        padding-left: 15px;
-        position: relative;
+        margin-bottom: 8px;
       }
-  
+
       .certifs {
         margin-top: 30px;
         background: #ecf0f1;
-        padding: 15px;
+        padding: 15px 25px;
         border-radius: 10px;
+        text-align: left;       /* texte aligné à gauche, comme un roman */
+      }
+
+      .certifs h2 {
+        text-align: center;     /* seul le titre reste centré */
+      }
+
+      .certifs h3 {
+        margin-top: 25px;
+        margin-bottom: 10px;
+      }
+
+      .certifs p {
+        text-align: justify;    /* paragraphes justifiés */
+        line-height: 1.5;
+      }
+
+      .inoreader-clip {
+        width: 100%;
+        height: 500px;
+        border: none;
+        border-radius: 10px;
+        background: white;
       }
 
     </style>
@@ -143,10 +165,27 @@
     </div>
 </nav>
     <main>
-        <div align="center" class="certifs">
-            <h2 align="center">Veille sur la supervision informatique</h2>
-            <script src="//rss.bloople.net/?url=https%3A%2F%2Fwww.centreon.com%2Ffr%2Ffeed%2F&limit=1&showtitle=false&type=js"></script>
-            <script src="//rss.bloople.net/?url=https%3A%2F%2Fblog.zabbix.com%2Ffeed%2F&limit=1&showtitle=false&type=js"></script>
+        <div class="certifs">
+            <h2>Veille sur la supervision informatique</h2>
+
+            <h3>Mon outil de veille : Inoreader</h3>
+            <p>
+                Pour centraliser mes sources, j'utilise <strong>Inoreader</strong>, un agrégateur de flux RSS.
+                Au lieu de consulter chaque site un par un, je suis abonné à leurs flux RSS : tous les nouveaux
+                articles arrivent automatiquement au même endroit. Inoreader est accessible depuis un navigateur
+                (inoreader.com), via une extension Chrome/Firefox et via une application mobile, avec un compte
+                synchronisé sur tous les supports.
+            </p>
+
+            <h3>Mes sources</h3>
+            <p>Mes flux sont regroupés dans un dossier <strong>« Supervision »</strong> :</p>
+            <ul>
+                <li><strong>Centreon</strong> : blog officiel (nouvelles versions, fonctionnalités, Centreon Monitoring Agent)</li>
+                <li><strong>Zabbix</strong> : blog officiel (nouveautés, bonnes pratiques, retours d'expérience)</li>
+            </ul>
+
+            <h3>Les derniers articles</h3>
+                 <iframe width="670" height="800" src="https://www.inoreader.com/stream/user/1004355510/tag/Supervision/view/html?cs=m" frameborder="0" tabindex="-1" class="inoreader-clip" ></iframe>
           </div>
     </main>
 </body>
